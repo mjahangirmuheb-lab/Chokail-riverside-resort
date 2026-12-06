@@ -1,0 +1,13 @@
+{
+  "availabilityMap": {
+    "unit-01": true,
+    "unit-02": true,
+    "unit-03": true,
+    "unit-04": true,
+    "unit-05": true,
+    "unit-06": true
+  },
+  "bookingsMap": {},
+  "bookingHistory": [],
+  "roomPhotosMap": {}
+}

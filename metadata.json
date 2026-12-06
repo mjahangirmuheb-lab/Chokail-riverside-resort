@@ -1,0 +1,6 @@
+{
+  "name": "چوکیل ریور سائیڈ فیملی ریزورٹ | Chokail Riverside Family Resort",
+  "description": "Serene riverside family resort in Chokail Serai, Bahrain, Swat Valley. Featuring river-view suites, duplex family cottages, riverside trout dining, interactive location map, and instant WhatsApp booking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
